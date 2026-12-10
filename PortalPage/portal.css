@@ -44,6 +44,11 @@ main {
   height: 600px;
   text-align: center;
 }
+#sandwhich-img {
+  width: 50%;
+  height: auto;
+  text-align: center;
+}
 footer {
    background-color: #9B7E46;
    text-align: center;
